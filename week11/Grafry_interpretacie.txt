@@ -1,0 +1,8 @@
+1. number_of_ratings_by_mounth
+Najviac hodnotení bolo zaznamenaných v auguste 2022 (330), zatiaľ čo najmenej vo februári 2021 (236). Aktivita používateľov bola počas sledovaného obdobia pomerne stabilná.
+
+2. ratings_by_count
+Najčastejším hodnotením bolo hodnotenie 5, ktoré bolo udelené 2 043-krát. Jednotlivé hodnotenia sú zastúpené pomerne rovnomerne.
+
+3. avarage_rating_by_age_group
+Najnižšie priemerné hodnotenie dosiahla veková skupina nad 75 rokov s hodnotou približne 2,99. Rozdiely medzi vekovými skupinami sú minimálne, keďže všetky priemery sa pohybujú okolo hodnoty 3.
