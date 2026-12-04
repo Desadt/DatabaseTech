@@ -1,0 +1,30 @@
+1. Počet objednávok podľa krajiny
+Najviac objednávok pochádza z USA (29), Nemecka (25) a Brazílie (19), ktoré predstavujú najaktívnejšie trhy. Najmenej objednávok bolo zaznamenaných v Argentíne, Nórsku a Poľsku, pričom každá z týchto krajín eviduje iba jednu objednávku.
+
+SQL:
+SELECT
+    order_month,
+    revenue
+FROM dbt_reporting.rpt_revenue_by_month
+ORDER BY order_month;
+
+2. TOP 10 produktov podľa tržieb
+Najvyššie tržby dosiahol produkt Côte de Blaye s hodnotou približne 63 000 menových jednotiek. Jeho tržby sú približne trojnásobne vyššie ako tržby druhého najúspešnejšieho produktu Thüringer Rostbratwurst.
+
+SQL:
+SELECT
+    product_name,
+    revenue
+FROM dbt_reporting.rpt_product_revenue
+ORDER BY revenue DESC, product_name
+LIMIT 10;
+
+3. Vývoj tržieb podľa mesiacov
+Od augusta 1996 do januára 1997 tržby postupne rástli, pričom svoje maximum dosiahli v januári 1997. Vo februári 1997 nastal výrazný pokles, ktorý môže byť spôsobený neúplnosťou údajov za posledný mesiac.
+
+SQL:
+SELECT
+    country,
+    order_count
+FROM dbt_reporting.rpt_orders_by_country
+ORDER BY order_count DESC, country;
